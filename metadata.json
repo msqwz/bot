@@ -1,0 +1,5 @@
+{
+  "name": "Manicure Master Bot & Dashboard",
+  "description": "A Telegram bot for clients to book manicure appointments, and a web dashboard for the master to manage them.",
+  "requestFramePermissions": []
+}
